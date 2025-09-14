@@ -1,0 +1,245 @@
+.chart-comp-main-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+    .pie-chart-section {
+        position: absolute;
+        // width: 76%;
+        // height: 76%;
+        width: 95%;
+        height: 95%;
+        filter: drop-shadow(0px 0px 4px #000000a6);
+        z-index: 2;
+
+    }
+
+    .doughnut-chart-section {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        // filter: drop-shadow(0px 0px 6px #000000a6);
+        z-index: 1;
+        margin-top: -1vw;
+        margin-left: -0.6vw;
+    }
+
+    .doughnut-chart2-section {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        filter: drop-shadow(0px 0px 6px #000000a6);
+        z-index: 0;
+        margin-top: 0vw;
+        margin-left: 0.5vw;
+    }
+
+    .content-sec {
+        z-index: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        // background-color: #fff;
+
+        .percentage {
+            position: absolute;
+            width: 70%;
+            height: 80%;
+            // border: 1px solid #fff;
+            font-size: clamp(0.2rem, 1.5vw, 1.5rem);
+            color: #fff;
+            transition: 0.5s ease-in-out;
+            clip: rect(0px, 10vw, 4vw, 10vw);
+        }
+
+        .stroke {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 0.2vw solid #fff;
+
+        }
+
+        .name {
+            position: absolute;
+            color: #fff;
+            font-size: clamp(0.4rem, 2.4vw, 2.4rem);
+            font-weight: 600;
+            line-height: 1;
+            // border: 1px solid #fff;
+
+        }
+
+        .circle {
+            position: absolute;
+            width: 0.66vw;
+            height: 0.66vw;
+            border-radius: 50%;
+            background-color: #fff;
+        }
+    }
+
+    .product_dev-content-div {
+        position: absolute;
+        width: 10vw;
+        height: 4vw;
+        right: -5vw;
+
+        .product_dev-progress {
+            right: -5%;
+            top: -86%;
+            display: flex;
+            justify-content: flex-end;
+            align-items: flex-end;
+
+
+
+        }
+
+        .stroke {
+            border-right: none;
+            border-bottom: none;
+            transform: skew(-40deg);
+            clip: rect(0px, 0vw, 4vw, 0px);
+            transition: 0.5s ease-in-out;
+        }
+
+        .circle {
+            top: -0.28vw;
+            left: 115%;
+            clip: rect(0px, 0vw, 4vw, 0px);
+            transition: 0.5s ease-in-out;
+        }
+
+        .name {
+            top: -1.2vw;
+            left: 128%;
+            clip: rect(0px, 0vw, 8vw, 0px);
+            transition: 0.5s ease-in-out;
+        }
+    }
+
+    .marketing-content-div {
+        position: absolute;
+        width: 10vw;
+        height: 4vw;
+        left: 1%;
+        bottom: 15%;
+
+        .marketing-progress {
+            left: -5%;
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-end;
+
+        }
+
+        .stroke {
+            border-left: none;
+            border-top: none;
+            transform: skew(-40deg);
+            clip: rect(0vw, 10vw, 4vw, 10vw);
+            transition: 0.5s ease-in-out;
+        }
+
+        .circle {
+            bottom: -0.26vw;
+            right: 115%;
+            clip: rect(0vw, 10vw, 4vw, 10vw);
+            transition: 0.5s ease-in-out;
+        }
+
+        .name {
+            bottom: -0.8vw;
+            right: 128%;
+            clip: rect(0vw, 10vw, 4vw, 10vw);
+            transition: 0.5s ease-in-out;
+            // display: flex;
+
+        }
+    }
+
+    .team_exp-content-div {
+        position: absolute;
+        width: 10vw;
+        height: 4vw;
+        left: -5vw;
+
+        .team_exp-progress {
+            left: -5%;
+            top: -86%;
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-end;
+
+        }
+
+        .stroke {
+            border-left: none;
+            border-bottom: none;
+            transform: skew(40deg);
+            clip: rect(0vw, 10vw, 4vw, 10vw);
+            transition: 0.5s ease-in-out;
+        }
+
+        .circle {
+            top: -0.28vw;
+            right: 115%;
+            clip: rect(0vw, 10vw, 4vw, 10vw);
+            transition: 0.5s ease-in-out;
+        }
+
+        .name {
+            top: -1.2vw;
+            right: 128%;
+            clip: rect(0vw, 15vw, 8vw, 15vw);
+            transition: 0.5s ease-in-out;
+        }
+    }
+
+    .operation-content-div {
+        position: absolute;
+        width: 10vw;
+        height: 4vw;
+        left: -2%;
+        top: 15%;
+
+        .operation-progress {
+            left: -5%;
+            top: -86%;
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-end;
+
+        }
+
+        .stroke {
+            border-left: none;
+            border-bottom: none;
+            transform: skew(40deg);
+            clip: rect(0vw, 10vw, 4vw, 10vw);
+            transition: 0.5s ease-in-out;
+        }
+
+        .circle {
+            top: -0.25vw;
+            right: 115%;
+            clip: rect(0vw, 10vw, 4vw, 10vw);
+            transition: 0.5s ease-in-out;
+        }
+
+        .name {
+            top: -1.2vw;
+            right: 128%;
+            clip: rect(0vw, 15vw, 4vw, 15vw);
+            transition: 0.5s ease-in-out;
+        }
+    }
+
+
+}

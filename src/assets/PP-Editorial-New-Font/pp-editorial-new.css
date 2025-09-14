@@ -1,0 +1,39 @@
+@font-face {
+    font-family: 'PP Editorial New';
+    src: url('PPEditorialNew-Ultralight.eot');
+    src: url('PPEditorialNew-Ultralight.eot?#iefix') format('embedded-opentype'),
+        url('PPEditorialNew-Ultralight.woff2') format('woff2'),
+        url('PPEditorialNew-Ultralight.woff') format('woff'),
+        url('PPEditorialNew-Ultralight.ttf') format('truetype'),
+        url('PPEditorialNew-Ultralight.svg#PPEditorialNew-Ultralight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PP Editorial New';
+    src: url('PPEditorialNew-Regular.eot');
+    src: url('PPEditorialNew-Regular.eot?#iefix') format('embedded-opentype'),
+        url('PPEditorialNew-Regular.woff2') format('woff2'),
+        url('PPEditorialNew-Regular.woff') format('woff'),
+        url('PPEditorialNew-Regular.ttf') format('truetype'),
+        url('PPEditorialNew-Regular.svg#PPEditorialNew-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PP Editorial New';
+    src: url('PPEditorialNew-Ultrabold.eot');
+    src: url('PPEditorialNew-Ultrabold.eot?#iefix') format('embedded-opentype'),
+        url('PPEditorialNew-Ultrabold.woff2') format('woff2'),
+        url('PPEditorialNew-Ultrabold.woff') format('woff'),
+        url('PPEditorialNew-Ultrabold.ttf') format('truetype'),
+        url('PPEditorialNew-Ultrabold.svg#PPEditorialNew-Ultrabold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+

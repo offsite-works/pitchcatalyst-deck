@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+.graph-bigger-comp2{
+    position: absolute;
+    display:flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 2vw 1.5vw;
+    padding-bottom: 1.25vw;
+    border-radius: 1vw;
+    background: #000000;
+  
+    // margin:auto;
+    // border:1px solid red;
+    .gbc-top-cont2{
+        display:flex;
+    //    border:1px solid green;
+    .y-axis2{
+        width: 3.75vw;
+        display:flex;
+        flex-direction: column-reverse;
+        justify-content: space-between;
+        // border:1px solid green;
+        padding-top: 9vw;
+        margin-right: -1.2vw;
+
+        p{
+            font-size: 0.6vw;
+            color:rgba(255, 255, 255, 0.781);
+            font-family: "League Spartan", sans-serif;
+        }
+    }
+}
+.gbc-bottom-cont2{
+    display:flex;
+    flex-direction: column;
+    align-items: flex-start;
+    // width: 97%;
+    // height: 5vh;
+    // border:1px solid yellow;
+
+    .x-axis-heading2{
+        width: 35vw;
+        display:flex;
+        justify-content: space-evenly;
+        align-items: center;
+        // border:1px solid violet;
+        padding:0.5vw 0vw;
+        margin-left: 2.65vw;
+        p{
+            font-size: 0.7vw;
+            width: 6.25vw;
+            text-align: center;
+            text-transform: capitalize;
+            color:white;
+            // border:1px solid orange;
+        }
+    }
+    .graph-x-Name2{
+        display: flex;
+        width: 95%;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 1.15vw;
+        // padding-top:1vw;
+        h2{
+            font-size: 1.8vw;
+            color:white;
+            line-height: 1.5;
+        }
+        p{
+            font-size: 1vw;
+            color:rgba(255, 255, 255,0.8);
+            font-style: italic;
+        }
+    }
+}
+}

@@ -1,0 +1,82 @@
+.graph-comp-main-container {
+    position: relative;
+    width: 2.28vw;
+    // height: 40vw;
+    height: 100%;
+    // background-color: #fff;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.4s ease-in-out;
+    transform-origin: bottom;
+    // border:1px solid red;
+
+    .value-sectiion {
+        position: absolute;
+        bottom: 0%;
+        width: 2vw;
+        background: transparent;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        transition: 0.4s ease-in-out;
+        margin-bottom: 0.5vw;
+        // border:1px solid red;
+
+        p {
+            color: #fff;
+            padding: 0.28em 0.8em 0.1em 0.8em;
+            border-radius: 0.35em;
+            font-size: clamp(0.4rem, 1vw, 1.5rem);
+            font-weight: 500;
+            transition: 0.7s ease-in-out;
+        }
+    }
+
+    .bar-wrapper {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        perspective: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: 0.4s ease-in-out;
+        transform-origin: bottom;
+
+        .top-frame {
+            position: absolute;
+            top: -1.1vw;
+            width: 70%;
+            aspect-ratio: 1 / 1;
+            transform-style: preserve-3d;
+            transform: rotateX(14deg) rotateY(0deg) rotateZ(45deg) skew(0deg, 0deg);
+            
+
+        }
+
+        .left-frame {
+            position: absolute;
+            top: 0.84%;
+            left: 0%;
+            width: 50%;
+            height: 96%;
+            transform: skew(0deg, 26deg);
+
+        }
+
+        .right-frame {
+            position: absolute;
+            top: 0.88%;
+            right: 1%;
+            width: 50%;
+            height: 96%;
+            transform-style: preserve-3d;
+            transform: skew(0deg, -26deg);
+
+
+        }
+    }
+
+}

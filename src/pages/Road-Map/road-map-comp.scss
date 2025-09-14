@@ -1,0 +1,168 @@
+.road-map-comp-main-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    box-sizing: border-box;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    overflow: hidden;
+
+    .rd-map-pc-logo {
+        position: absolute;
+        top: 2vw;
+        left: 2.5vw;
+        width: 7%;
+        object-fit: contain;
+        z-index: 2;
+    }
+
+    .roadmap-heading {
+        position: absolute;
+        bottom: 5vw;
+        left: 15vw;
+        z-index: 2;
+        clip-path: rect(0px 0vw 2000px 0px);
+        transition: 1.5s ease-in-out;
+
+        //  border:1px solid red;
+        h1 {
+            font-size: 2.65vw;
+            font-weight: 600;
+            background: rgb(255, 255, 255);
+            background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.25) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    }
+
+    .pc-text-rd {
+        position: absolute;
+        top: 48%;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(0);
+        width: 18vw;
+        object-fit: contain;
+        transform-origin: bottom;
+        transition: 1s ease-in-out;
+    }
+
+    .roadmap-bg1 {
+        position: absolute;
+        top: 0vw;
+        width: 80%;
+        object-fit: contain;
+        transition: 1.5s ease-in-out;
+        transform-origin: bottom;
+        transform: scale(0);
+        // border:1px solid red;
+    }
+
+    .roadmap-cont {
+        width: 100%;
+        // border:1px solid green;
+        z-index: 1;
+        margin-top: 4vw;
+        clip-path: rect(0px 0vw 2000px 0px);
+        transition: 1.5s ease-in-out;
+
+        .roadmap {
+            width: 100%;
+            object-fit: contain;
+        }
+    }
+
+    .roadmap-com {
+        position: absolute;
+        //         background: rgb(222,252,1);
+        // background: linear-gradient(165deg, rgba(222,252,1,1) 0%, rgba(0,0,0,0.2) 100%);
+        background: rgb(0, 0, 0);
+        background: linear-gradient(313deg, rgba(0, 0, 0, 1) 0%, rgba(222, 252, 1, 1) 100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 1vw;
+        transition: 1s ease-in-out;
+        transform: scale(0);
+        z-index: 2;
+
+        .roadmap-com-inner {
+            width: 100%;
+            background: rgb(0, 0, 0);
+            background: linear-gradient(111deg, rgba(0, 0, 0, 1) 0%, rgba(36, 36, 36, 1) 100%);
+            border-radius: 1vw;
+            padding: 1vw;
+            margin: 0.06vw;
+            // border:1px solid red;
+
+            .rd-map-inner-div1 {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 0.5vw 0vw;
+                // border:1px solid green;
+
+                h2 {
+                    font-size: 1.5vw;
+                    color: #DAFA42;
+                    line-height: 0.7;
+                    margin-top: 0.15vw;
+                    // border:1px solid red;
+                }
+
+                .rd-map-img {
+                    width: 1.85vw;
+                    object-fit: contain;
+                    // margin-left: 4vw;
+                    margin-bottom: 0.15vw;
+                    align-self: flex-start;
+                    // border:1px solid red;
+                }
+
+                .rd-start {
+                    width: 3.2vw;
+                }
+            }
+
+            p {
+                font-size: 1vw;
+                letter-spacing: 0.1vw;
+
+                span {
+                    display: inline-block;
+                    width: 0.25vw;
+                    height: 0.25vw;
+                    border-radius: 50%;
+                    background-color: white;
+                    margin-bottom: 0.2vw;
+                }
+            }
+        }
+
+    }
+
+    .roadmap-div1 {
+        width: 22.5vw;
+        margin-right: 50vw;
+        margin-bottom: 15vw;
+        box-shadow: 0.4vw 0.42vw 0.28vw 0px rgba(0, 0, 0, 0.75);
+        transform-origin: bottom;
+
+    }
+
+    .roadmap-div2 {
+        margin-top: 30vw;
+        transform-origin: top;
+        // box-shadow: 8px 9px 5px 0px rgba(0,0,0,0.75);
+    }
+
+    .roadmap-div3 {
+        width: 22.5vw;
+        margin-left: 50vw;
+        margin-bottom: 15vw;
+        box-shadow: 0.4vw 0.42vw 0.28vw 0px rgba(0, 0, 0, 0.75);
+        transform-origin: bottom;
+    }
+}

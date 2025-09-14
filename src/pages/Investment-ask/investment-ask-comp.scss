@@ -1,0 +1,252 @@
+.investment-ask-comp-main-container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background-color: #000;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+
+
+  // .hidden-layer {
+  //   position: absolute;
+  //   z-index: 2;
+  //   width: 100%;
+  //   height: 100%;
+  //   // background-color: #00000075;
+  // }
+
+  .vector-img-div {
+    position: absolute;
+    left: -18vw;
+    top: -3vw;
+    width: 42vw;
+    height: 16vw;
+    // border: 1px solid #fff;
+    clip: rect(0px, 50vw, 20vw, 0px);
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  .logo-img {
+    position: absolute;
+    width: 8vw;
+    top: 6%;
+    left: 2.5%;
+  }
+
+  .bar-vector-left {
+    position: absolute;
+    left: 0;
+    width: 15vw;
+    height: 80vh;
+    // border: 1px solid #fff;
+    margin-top: 15vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8%;
+    transform: translate(-25%);
+    transition: 0.8s ease-in-out 0.5s;
+
+    .bar-one-img {
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .bar-two-img {
+      height: 80%;
+      object-fit: contain;
+    }
+
+    .bar-three-img {
+      height: 60%;
+      object-fit: contain;
+    }
+  }
+
+  .vector-left {
+    position: absolute;
+    top: 35vh;
+    left: -6vw;
+    width: 58vw;
+    z-index: 0;
+    transition: 1.4s ease-in-out;
+    // clip: rect(0px, 58vw, 40vw, 0px);
+    clip: rect(0px, 0vw, 40vw, 0px);
+
+
+    .vector-left-img {
+      width: 100%;
+      object-fit: contain;
+    }
+  }
+
+  .vector-right {
+    position: absolute;
+    top: 35vh;
+    right: -6vw;
+    width: 58vw;
+    z-index: 0;
+    transition: 1.4s ease-in-out;
+    // border: 1px solid #fff;
+    // clip: rect(0px, 58vw, 40vw, 0vw);
+    clip: rect(0px, 58vw, 40vw, 58vw);
+
+
+    .vector-right-img {
+      width: 100%;
+      object-fit: contain;
+      transform: scaleX(-1);
+    }
+  }
+
+  .middle-section {
+    width: 34vw;
+    height: 34vw;
+    margin-top: 25vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+
+    .chart-circle {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      transform: scale(0);
+      transition: 0.5s ease-in-out 1.6s;
+    }
+
+
+  }
+
+  .bar-vector-right {
+    position: absolute;
+    right: 0;
+    width: 15vw;
+    height: 80vh;
+    // border: 1px solid #fff;
+    margin-top: 15vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8%;
+    transform: translate(25%);
+    transition: 0.8s ease-in-out 0.5s;
+
+    .bar-one-img {
+      height: 60%;
+      object-fit: contain;
+    }
+
+    .bar-two-img {
+      height: 80%;
+      object-fit: contain;
+    }
+
+    .bar-three-img {
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  .funding-request-heading {
+    position: absolute;
+    top: 8vh;
+    width: 35vw;
+    height: 8vw;
+    border: 1px solid #FDDC75;
+    border-bottom: none;
+    border-radius: 1.2vw;
+    display: flex;
+    flex-direction: column;
+    // justify-content: center;
+    align-items: center;
+    overflow: hidden;
+
+    .slider {
+      width: 100%;
+      height: 100%;
+      // transform: translateY(0%);
+      transform: translateY(00%);
+      transition: 0.8s ease-in-out;
+
+      .text {
+        width: 100%;
+        min-height: 100%;
+        color: #fff;
+        font-weight: 600;
+        // border: 5px solid #fff;
+        // padding: 0.5em;
+        box-sizing: border-box;
+
+        span {
+          color: #D3FF00;
+        }
+      }
+
+      .ia-text {
+        background: linear-gradient(65deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: clamp(0.4rem, 3vw, 3.2rem);
+      }
+
+      .eo-text {
+        text-align: center;
+        font-size: clamp(0.4rem, 2vw, 2.5rem);
+        padding-top: 0.4em;
+
+      }
+
+      .ri-text {
+        text-align: center;
+        font-size: clamp(0.4rem, 2vw, 2.5rem);
+        line-height: 1.2;
+        padding-top: 0.2em;
+
+      }
+
+      .uop-text {
+        text-align: center;
+        font-size: clamp(0.4rem, 2.4vw, 2.5rem);
+        line-height: 1;
+        padding-top: 0.2em;
+
+
+        em {
+          font-size: clamp(0.4rem, 1.5vw, 2.5rem);
+
+        }
+      }
+
+      .fr-text {
+        text-align: center;
+        font-size: clamp(0.4rem, 2.6vw, 3rem);
+      }
+
+    }
+
+
+  }
+
+}

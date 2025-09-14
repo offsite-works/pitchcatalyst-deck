@@ -1,0 +1,409 @@
+.market-opportunity-comp-main-container {
+    width: 100%;
+    height: 100vh;
+    box-sizing: border-box;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    .hidden-layer {
+        position: absolute;
+        z-index: 2;
+        width: 100%;
+        height: 100%;
+        // background-color: #00000075;
+    }
+
+
+    .logo-img {
+        position: absolute;
+        width: 8vw;
+        top: 6%;
+        left: 2.5%;
+    }
+
+    .middle-container {
+        position: absolute;
+        top: 10vh;
+        width: 100%;
+        height: 90%;
+        // border: 1px solid #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 2% 0 0 2.5%;
+        overflow: hidden;
+
+        .left-section {
+            width: 50%;
+            height: 100%;
+            // border: 1px solid #fff;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 4%;
+
+            .top-div {
+                position: relative;
+                // border: 1px solid #fff;
+                width: 100%;
+                height: 10%;
+                box-sizing: border-box;
+                top: 0%;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-start;
+                gap: 0.5vh;
+
+
+                .heading-div {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    font-family: "Poppins", sans-serif;
+
+
+                    .text-span1 {
+                        font-family: "Poppins", sans-serif;
+                        font-size: clamp(0.8rem, 2.8vw, 3rem);
+                        font-weight: 800;
+                        background: linear-gradient(65deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 120%);
+                        background-clip: text;
+                        -webkit-background-clip: text;
+                        -webkit-text-fill-color: transparent;
+                    }
+
+                }
+
+            }
+
+            .bottom-div {
+                width: 100%;
+                height: 85%;
+                // border: 1px solid #fff;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 5%;
+                padding-right: 4%;
+
+                // -----------------------------------
+                .target-audiance-section {
+                    width: 100%;
+                    height: 45%;
+                    // border: 1px solid #fff000;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: flex-start;
+                    gap: 4%;
+
+
+                    h4 {
+                        font-size: clamp(0.4rem, 1.6vw, 2rem);
+                        font-weight: 500;
+                        color: #EBFF03;
+                    }
+
+                    p {
+                        width: 90%;
+                        font-size: clamp(0.4rem, 1.1vw, 1.2rem);
+                        line-height: 1.2;
+                        font-weight: 300;
+                        color: #fff;
+                    }
+
+                    .information {
+                        width: 100%;
+                        height: 6vw;
+                        // border: 1px solid #fff;
+                        display: flex;
+                        flex-direction: column;
+                        gap: 5%;
+
+                        p {
+                            font-size: clamp(0.4rem, 1.4vw, 1.6rem);
+                            line-height: 1.1;
+                            font-weight: 300;
+                            color: #838E00;
+
+                        }
+
+                        .bar-main {
+                            width: 100%;
+                            height: 25%;
+                            display: flex;
+                            position: relative;
+                            // border: 1px solid #fff;
+
+                            .span1 {
+                                position: absolute;
+                                width: 30%;
+                                height: 100%;
+                                font-size: clamp(0.45rem, 1vw, 1.2rem);
+                                background: linear-gradient(65deg, rgba(93, 106, 30, 1) 0%, rgba(182, 208, 60, 1) 60%);
+                                box-shadow: 0.2vw 0vw 6px #0000009e;
+                                z-index: 2;
+                                border-radius: 0 50px 50px 0;
+                                text-align: right;
+                                color: #fff;
+                                padding: 0em 4em;
+                                transition: 0.6s ease-in-out 0.5s;
+                                transform: scaleX(0);
+                                transform-origin: left;
+                                text-shadow: 0.1em 0.1em 2px #000000db;
+
+                            }
+
+                            .span2 {
+                                position: absolute;
+                                width: 50%;
+                                height: 100%;
+                                font-size: clamp(0.45rem, 1vw, 1.2rem);
+                                background: linear-gradient(65deg, rgba(82, 93, 31, 1) 20%, rgba(173, 195, 66, 1) 40%);
+                                box-shadow: 0.2vw 0vw 6px #0000009e;
+                                z-index: 1;
+                                border-radius: 0 50px 50px 0;
+                                text-align: right;
+                                color: #fff;
+                                padding: 0em 4em;
+                                transition: 0.6s ease-in-out;
+                                transition: 0.8s ease-in-out 1s;
+                                transform: scaleX(0);
+                                transform-origin: left;
+                                text-shadow: 0.1em 0.1em 2px #000000db;
+
+                            }
+
+                            .span3 {
+                                position: absolute;
+                                width: 100%;
+                                height: 100%;
+                                font-size: clamp(0.45rem, 1vw, 1.2rem);
+                                background: linear-gradient(65deg, rgba(24, 148, 39, 1) 20%, rgba(218, 250, 66, 1) 100%);
+                                z-index: 0;
+                                border-radius: 0 50px 50px 0;
+                                text-align: right;
+                                color: #fff;
+                                padding: 0em 10em;
+                                transition: 1.2s ease-in-out 1.5s;
+                                transform: scaleX(0);
+                                transform-origin: left;
+                                text-shadow: 0.1em 0.1em 2px #000000db;
+
+                            }
+
+                        }
+
+                        .bar-content {
+                            width: 100%;
+                            height: 35%;
+                            display: flex;
+                            // border: 1px solid #fff;
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            position: relative;
+                            opacity: 0;
+                            transition: 0.6s ease-in-out 2.5S;
+
+                            .p1 {
+                                color: #fff;
+                                position: absolute;
+                                width: 25%;
+                                height: 100%;
+                                z-index: 2;
+                                text-align: right;
+                                font-size: clamp(0.4em, 1.2vw, 1.4rem);
+                                text-align: left;
+
+                            }
+
+                            .p2 {
+                                color: #fff;
+                                position: absolute;
+                                width: 42%;
+                                height: 100%;
+                                z-index: 1;
+                                text-align: right;
+                                font-size: clamp(0.4rem, 1.2vw, 1.4rem);
+
+                            }
+
+                            .p3 {
+                                color: #fff;
+                                position: absolute;
+                                width: 80%;
+                                height: 100%;
+                                z-index: 0;
+                                text-align: right;
+                                font-size: clamp(0.4rem, 1.2vw, 1.4rem);
+
+                            }
+
+                        }
+                    }
+                }
+
+                // -----------------------------------
+
+                .market-trends-section {
+                    width: 100%;
+                    height: 55%;
+                    // border: 1px solid #fff000;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: flex-start;
+                    gap: 4%;
+                    overflow: hidden;
+
+                    h4 {
+                        font-size: clamp(0.4rem, 1.6vw, 2rem);
+                        font-weight: 500;
+                        color: #EBFF03;
+                    }
+
+                    p {
+                        width: 90%;
+                        font-size: clamp(0.4rem, 1.1vw, 1.2rem);
+                        line-height: 1.1;
+                        font-weight: 300;
+                        color: #fff;
+                    }
+
+                    .information {
+                        width: 100%;
+                        height: 6vw;
+                        // border: 1px solid #fff;
+                        display: flex;
+                        flex-direction: column;
+                        gap: 10%;
+
+                        p {
+                            font-size: clamp(0.4rem, 1.4vw, 1.8rem);
+                            line-height: 1.1;
+                            font-weight: 300;
+                            color: #838E00;
+
+                        }
+
+                        .bar-main {
+                            width: 100%;
+                            height: 25%;
+                            display: flex;
+                            flex-direction: column;
+                            position: relative;
+                            // border: 1px solid #fff;
+                            gap: 35%;
+                            font-size: clamp(0.4rem, 1vw, 1.2rem);
+
+
+                            .span1 {
+                                width: 100%;
+                                height: 100%;
+                                background: linear-gradient(65deg, rgba(29, 29, 25, 1) 40%, rgba(29, 29, 25, 0.4)100%);
+                                border-radius: 0 50px 50px 0;
+                                display: flex;
+                                transition: 0.6s ease-in-out 2.5s;
+                                opacity: 0;
+
+
+                                .text {
+                                    background: linear-gradient(65deg, rgba(93, 106, 30, 1) 0%, rgba(182, 208, 60, 1) 60%);
+                                    padding: 0em 0.8em;
+                                    width: 75%;
+                                    height: 100%;
+                                    border-radius: 0 50px 50px 0;
+                                    font-size: clamp(0.45rem, 1vw, 1.2rem);
+                                    text-align: left;
+                                    box-shadow: 0.2vw 0vw 4px #0000009c;
+                                    color: #fff;
+                                    transition: 0.6s ease-in-out 2.7s;
+                                    transform: scaleX(0);
+                                    transform-origin: left;
+                                    text-shadow: 0.1em 0.1em 2px #000000db;
+
+                                }
+                            }
+
+                            .span2 {
+                                width: 100%;
+                                height: 100%;
+                                background: linear-gradient(65deg, rgba(29, 29, 25, 1) 40%, rgba(29, 29, 25, 0.4)100%);
+                                border-radius: 0 50px 50px 0;
+                                display: flex;
+                                transition: 0.6s ease-in-out 3.5s;
+                                opacity: 0;
+
+                                .text {
+                                    background: linear-gradient(65deg, rgba(93, 106, 30, 1) 0%, rgba(182, 208, 60, 1) 60%);
+                                    padding: 0em 0.8em;
+                                    width: 55%;
+                                    height: 100%;
+                                    border-radius: 0 50px 50px 0;
+                                    font-size: clamp(0.45rem, 1vw, 1.2rem);
+                                    text-align: left;
+                                    box-shadow: 0.2vw 0vw 4px #0000009c;
+                                    color: #fff;
+                                    transition: 0.6s ease-in-out 3.7s;
+                                    transform: scaleX(0);
+                                    transform-origin: left;
+                                    text-shadow: 0.1em 0.1em 2px #000000db;
+
+                                }
+                            }
+
+                            .span3 {
+                                width: 100%;
+                                height: 100%;
+                                background: linear-gradient(65deg, rgba(29, 29, 25, 1) 40%, rgba(29, 29, 25, 0.4)100%);
+                                border-radius: 0 50px 50px 0;
+                                display: flex;
+                                transition: 0.6s ease-in-out 4.5s;
+                                opacity: 0;
+
+                                .text {
+                                    background: linear-gradient(65deg, rgba(93, 106, 30, 1) 0%, rgba(182, 208, 60, 1) 60%);
+                                    padding: 0em 0.8em;
+                                    width: 65%;
+                                    height: 100%;
+                                    border-radius: 0 50px 50px 0;
+                                    font-size: clamp(0.45rem, 1vw, 1.2rem);
+                                    text-align: left;
+                                    box-shadow: 0.2vw 0vw 4px #0000009c;
+                                    color: #fff;
+                                    transition: 0.6s ease-in-out 4.7s;
+                                    transform: scaleX(0);
+                                    transform-origin: left;
+                                    text-shadow: 0.1em 0.1em 2px #000000db;
+                                }
+                            }
+
+                        }
+
+
+                    }
+                }
+
+            }
+
+        }
+
+        .right-section {
+            width: 50%;
+            height: 110%;
+            border-left: 1px solid #ffffff1e;
+            margin-top: -5%;
+            // border: 1px solid #fff;
+        }
+    }
+
+}
